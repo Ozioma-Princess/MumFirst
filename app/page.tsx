@@ -19,7 +19,7 @@ import {
 } from "@/components/Icons";
 import { PhoneMockup } from "@/components/PhoneMockup";
 import { Reveal } from "@/components/Reveal";
-import { Waitlist } from "@/components/Waitlist";
+import { Logo } from "@/components/Logo";
 
 /* ───────────────────────── content ───────────────────────── */
 
@@ -143,17 +143,6 @@ function SectionHead({
   );
 }
 
-function Logo() {
-  return (
-    <a href="#top" className="logo" aria-label="MamaFirst home">
-      <span className="logo-mark">
-        <HeartIcon width={18} height={18} strokeWidth={2.2} />
-      </span>
-      MamaFirst
-    </a>
-  );
-}
-
 /* ───────────────────────── page ───────────────────────── */
 
 export default function Home() {
@@ -172,9 +161,14 @@ export default function Home() {
             <a href="#journey">How it works</a>
             <a href="#faq">FAQ</a>
           </nav>
-          <a href="#waitlist" className="btn btn-primary btn-sm">
-            Get early access
-          </a>
+          <div className="nav-actions">
+            <a href="/login" className="btn-link">
+              Sign in
+            </a>
+            <a href="/signup" className="btn btn-primary btn-sm">
+              Get started
+            </a>
+          </div>
         </div>
       </header>
 
@@ -197,8 +191,8 @@ export default function Home() {
                 path to help when something doesn&rsquo;t feel right.
               </p>
               <div className="hero-cta">
-                <a href="#waitlist" className="btn btn-primary">
-                  Get early access <ArrowIcon width={18} height={18} />
+                <a href="/signup" className="btn btn-primary">
+                  Create your free account <ArrowIcon width={18} height={18} />
                 </a>
                 <a href="#safety" className="btn btn-ghost">
                   How we keep you safe
@@ -252,7 +246,7 @@ export default function Home() {
             <Reveal>
               <p className="gap-line">
                 MamaFirst is built for that gap: <strong>continuous, accessible, locally relevant
-                  support</strong> that looks after both the mother&rsquo;s health and the
+                support</strong> that looks after both the mother&rsquo;s health and the
                 baby&rsquo;s.
               </p>
             </Reveal>
@@ -503,16 +497,23 @@ export default function Home() {
         </section>
 
         {/* FINAL CTA */}
-        <section className="cta" id="waitlist" aria-labelledby="cta-title">
+        <section className="cta" id="start" aria-labelledby="cta-title">
           <div className="container cta-inner">
             <Reveal>
-              <p className="eyebrow on-dark">Join us</p>
+              <p className="eyebrow on-dark">Join MamaFirst</p>
               <h2 id="cta-title">Because every mother deserves support.</h2>
               <p className="lead on-dark">
                 A world where no first-time mother has to navigate pregnancy, childbirth and
-                newborn care alone. Be first to know when MamaFirst opens.
+                newborn care alone. Start free today.
               </p>
-              <Waitlist />
+              <div className="cta-buttons">
+                <a href="/signup" className="btn btn-light">
+                  Create your free account <ArrowIcon width={18} height={18} />
+                </a>
+                <a href="/login" className="btn btn-outline-light">
+                  I already have an account
+                </a>
+              </div>
             </Reveal>
           </div>
         </section>
@@ -521,7 +522,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="container footer-grid">
           <div>
-            <Logo />
+            <Logo light />
             <p className="footer-tag">Your First Baby. Your First Guide.</p>
           </div>
           <p className="disclaimer">
@@ -532,7 +533,7 @@ export default function Home() {
           </p>
         </div>
         <div className="container footer-base">
-          <p>© {new Date().getFullYear()} MamaFirst. </p>
+          <p>© {new Date().getFullYear()} MamaFirst. Hackathon prototype.</p>
         </div>
       </footer>
     </>

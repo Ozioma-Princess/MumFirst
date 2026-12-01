@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree } from "next/font/google";
 import "./globals.css";
+import "./app.css";
 
 const figtree = Figtree({
   subsets: ["latin"],
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FFF9F3",
+  themeColor: "#FFF8F1",
   width: "device-width",
   initialScale: 1,
 };

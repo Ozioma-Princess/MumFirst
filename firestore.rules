@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// MamaFirst — every record belongs to exactly one mother.
+// MumFirst — every record belongs to exactly one mother.
 // Nobody (including other signed-in users) can read another user's data.
 service cloud.firestore {
   match /databases/{database}/documents {

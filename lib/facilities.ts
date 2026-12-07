@@ -2,7 +2,7 @@
  * MamaConnect facility directory.
  *
  * IMPORTANT: these are well-known teaching hospitals included as STARTER
- * ENTRIES only. None of the details has been verified by MamaFirst yet:
+ * ENTRIES only. None of the details has been verified by MumFirst yet:
  * `verified` is false and no phone numbers are listed. Before launch, each
  * facility must be verified (contact, services, hours) and kept up to date.
  */

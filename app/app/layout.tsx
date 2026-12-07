@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth-context";
 import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
-  title: "MamaFirst",
+  title: "MumFirst",
   robots: { index: false },
 };
 

@@ -54,7 +54,7 @@ export default function CarePage() {
       <div className="notice" role="note">
         <AlertIcon width={18} height={18} />
         <span>
-          <strong>Starter directory — not yet verified.</strong> These are well-known hospitals. Their services, hours and phone numbers haven’t been verified by MamaFirst yet, so please call ahead where you can. Verified listings will replace these before launch.
+          <strong>Starter directory — not yet verified.</strong> These are well-known hospitals. Their services, hours and phone numbers haven’t been verified by MumFirst yet, so please call ahead where you can. Verified listings will replace these before launch.
         </span>
       </div>
 

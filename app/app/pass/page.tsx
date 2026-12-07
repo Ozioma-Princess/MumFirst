@@ -46,7 +46,7 @@ export default function PassPage() {
   }
 
   const summary = useMemo(() => {
-    const L: string[] = ["MamaFirst health summary (shared by the mother)", ""];
+    const L: string[] = ["MumFirst health summary (shared by the mother)", ""];
     L.push(`Name: ${profile.displayName || "—"}`);
     if (profile.stage === "pregnant") {
       const g = gestation(profile.dueDate);
@@ -70,7 +70,7 @@ export default function PassPage() {
       const done = VISITS.filter((v) => profile.immunDone?.[`imm:${v.id}`]).map((v) => v.label);
       L.push(`Immunization visits marked done: ${done.length ? done.join(", ") : "none recorded"}`);
     }
-    L.push("", "Prepared by the mother using MamaFirst. Not a medical record; please verify with her health card.");
+    L.push("", "Prepared by the mother using MumFirst. Not a medical record; please verify with her health card.");
     return L.join("\n");
   }, [profile, blood, allergies, conditions, facility, notes, growth]);
 

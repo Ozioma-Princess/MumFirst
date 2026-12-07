@@ -76,7 +76,7 @@ const alsoModules = [
 
 const journey = [
   { title: "Register", text: "Create your profile, choose your language and share your pregnancy or birth details." },
-  { title: "Personalise", text: "MamaFirst builds your care plan, milestones, reminders and dashboard." },
+  { title: "Personalise", text: "MumFirst builds your care plan, milestones, reminders and dashboard." },
   { title: "Everyday support", text: "Track care activities and ask MamaGuide whenever you’re unsure." },
   { title: "Spot risk", text: "MamaSOS checks what you report against clinician-approved rules." },
   { title: "Get help fast", text: "If it’s needed, you get emergency instructions or a professional referral." },
@@ -85,8 +85,8 @@ const journey = [
 ];
 
 const trust = [
-  { icon: <BookIcon />, title: "Grounded in approved sources", text: "Health answers are drawn from a controlled, reviewed knowledge base — not invented. If it isn’t supported, MamaFirst says so and refers you." },
-  { icon: <ShieldIcon />, title: "No diagnosing, no prescribing", text: "MamaFirst educates and guides. It never diagnoses a condition, prescribes medicine, or tells a mother to delay emergency care." },
+  { icon: <BookIcon />, title: "Grounded in approved sources", text: "Health answers are drawn from a controlled, reviewed knowledge base — not invented. If it isn’t supported, MumFirst says so and refers you." },
+  { icon: <ShieldIcon />, title: "No diagnosing, no prescribing", text: "MumFirst educates and guides. It never diagnoses a condition, prescribes medicine, or tells a mother to delay emergency care." },
   { icon: <LockIcon />, title: "Private by default", text: "Encrypted data, clear consent for sharing, and mood check-ins that stay hidden from caregivers unless you decide otherwise." },
   { icon: <SignalIcon />, title: "Built for real life", text: "Simple words, clear icons, voice support and low-data design, so essential help works on a weak connection." },
 ];
@@ -100,11 +100,11 @@ const partners = [
 
 const faqs = [
   {
-    q: "Does MamaFirst replace my doctor or midwife?",
-    a: "No. MamaFirst helps you understand your care needs, recognise warning signs and reach professional support sooner. It never replaces doctors, nurses or hospitals.",
+    q: "Does MumFirst replace my doctor or midwife?",
+    a: "No. MumFirst helps you understand your care needs, recognise warning signs and reach professional support sooner. It never replaces doctors, nurses or hospitals.",
   },
   {
-    q: "How does MamaFirst know when something is an emergency?",
+    q: "How does MumFirst know when something is an emergency?",
     a: "A separate, clinician-reviewed rules engine checks reported symptoms against predefined danger signs. The AI assistant can explain, but it can never override a red-flag rule.",
   },
   {
@@ -186,7 +186,7 @@ export default function Home() {
                 <span className="accent">Your First Guide.</span>
               </h1>
               <p className="hero-lead">
-                MamaFirst walks with you from pregnancy through childbirth, postpartum recovery and
+                MumFirst walks with you from pregnancy through childbirth, postpartum recovery and
                 your baby&rsquo;s first birthday — with trusted guidance, daily tracking and a fast
                 path to help when something doesn&rsquo;t feel right.
               </p>
@@ -245,7 +245,7 @@ export default function Home() {
           <div className="container">
             <Reveal>
               <p className="gap-line">
-                MamaFirst is built for that gap: <strong>continuous, accessible, locally relevant
+                MumFirst is built for that gap: <strong>continuous, accessible, locally relevant
                 support</strong> that looks after both the mother&rsquo;s health and the
                 baby&rsquo;s.
               </p>
@@ -500,7 +500,7 @@ export default function Home() {
         <section className="cta" id="start" aria-labelledby="cta-title">
           <div className="container cta-inner">
             <Reveal>
-              <p className="eyebrow on-dark">Join MamaFirst</p>
+              <p className="eyebrow on-dark">Join MumFirst</p>
               <h2 id="cta-title">Because every mother deserves support.</h2>
               <p className="lead on-dark">
                 A world where no first-time mother has to navigate pregnancy, childbirth and
@@ -526,14 +526,14 @@ export default function Home() {
             <p className="footer-tag">Your First Baby. Your First Guide.</p>
           </div>
           <p className="disclaimer">
-            <strong>Important:</strong> MamaFirst provides health education and navigation support.
+            <strong>Important:</strong> MumFirst provides health education and navigation support.
             It does not diagnose conditions, prescribe medication or replace doctors, nurses or
             hospitals. If you think you or your baby may be in danger, go to the nearest hospital or
             call your local emergency number immediately.
           </p>
         </div>
         <div className="container footer-base">
-          <p>© {new Date().getFullYear()} MamaFirst. Hackathon prototype.</p>
+          <p>© {new Date().getFullYear()} MumFirst. Hackathon prototype.</p>
         </div>
       </footer>
     </>

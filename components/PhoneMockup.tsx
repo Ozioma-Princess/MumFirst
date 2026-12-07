@@ -3,7 +3,7 @@ import { AlertIcon, BabyIcon, CheckIcon, SyringeIcon } from "./Icons";
 /** Illustrative preview of the “My Today” screen. Decorative only. */
 export function PhoneMockup() {
   return (
-    <figure className="phone-wrap" aria-label="Illustrative preview of the MamaFirst My Today screen">
+    <figure className="phone-wrap" aria-label="Illustrative preview of the MumFirst My Today screen">
       <div className="phone" aria-hidden="true">
         <div className="phone-notch" />
         <div className="phone-screen">

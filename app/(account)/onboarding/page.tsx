@@ -292,13 +292,13 @@ export default function OnboardingPage() {
                 <label className="checkline">
                   <input type="checkbox" checked={c1} onChange={(e) => setC1(e.target.checked)} />
                   <span>
-                    I understand MamaFirst gives health information and <strong>does not replace doctors, nurses or hospitals</strong>. In an emergency I will go to hospital or call 112.
+                    I understand MumFirst gives health information and <strong>does not replace doctors, nurses or hospitals</strong>. In an emergency I will go to hospital or call 112.
                   </span>
                 </label>
                 <label className="checkline">
                   <input type="checkbox" checked={c2} onChange={(e) => setC2(e.target.checked)} />
                   <span>
-                    I agree that MamaFirst stores my health information securely to personalise my care. It is private to me, and I can export or delete it any time in Settings. Location is only used when I choose to share it.
+                    I agree that MumFirst stores my health information securely to personalise my care. It is private to me, and I can export or delete it any time in Settings. Location is only used when I choose to share it.
                   </span>
                 </label>
               </div>

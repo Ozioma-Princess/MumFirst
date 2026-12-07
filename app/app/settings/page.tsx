@@ -75,7 +75,7 @@ export default function SettingsPage() {
       const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = "mamafirst-my-data.json";
+      a.download = "mumfirst-my-data.json";
       a.click();
       URL.revokeObjectURL(a.href);
     } catch {

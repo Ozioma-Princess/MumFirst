@@ -1,7 +1,7 @@
 import type { SVGProps } from "react";
 
 /**
- * MamaFirst mark: an “M” drawn as two rounded arches — a mother’s arms —
+ * MumFirst mark: an “M” drawn as two rounded arches — a mother’s arms —
  * holding a small gold dot, her baby. Reads as a heart-like embrace.
  */
 export function LogoMark({
@@ -14,7 +14,7 @@ export function LogoMark({
       width={size}
       height={size}
       role="img"
-      aria-label="MamaFirst"
+      aria-label="MumFirst"
       {...props}
     >
       <rect width="64" height="64" rx="19" fill="#8a2a5c" />
@@ -34,14 +34,14 @@ export function LogoMark({
 export function Wordmark({ light = false }: { light?: boolean }) {
   return (
     <span className={light ? "wordmark light" : "wordmark"}>
-      Mama<span>First</span>
+      Mum<span>First</span>
     </span>
   );
 }
 
 export function Logo({ href = "/", light = false, size = 36 }: { href?: string; light?: boolean; size?: number }) {
   return (
-    <a href={href} className="logo" aria-label="MamaFirst home">
+    <a href={href} className="logo" aria-label="MumFirst home">
       <LogoMark size={size} aria-hidden="true" role="presentation" />
       <Wordmark light={light} />
     </a>

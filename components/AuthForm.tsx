@@ -103,7 +103,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
             </li>
           </ul>
         </div>
-        <p style={{ fontSize: "0.9rem", margin: 0 }}>MamaFirst never replaces your doctor, nurse or hospital.</p>
+        <p style={{ fontSize: "0.9rem", margin: 0 }}>MumFirst never replaces your doctor, nurse or hospital.</p>
       </section>
 
       <section className="au-form">
@@ -113,7 +113,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
           </div>
           <h1>{isSignup ? "Create your account" : "Welcome back"}</h1>
           <p className="a-sub">
-            {isSignup ? "It’s free. Start in under two minutes." : "Sign in to continue to MamaFirst."}
+            {isSignup ? "It’s free. Start in under two minutes." : "Sign in to continue to MumFirst."}
           </p>
 
           {!configured ? (
@@ -249,7 +249,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
               </>
             ) : (
               <>
-                New to MamaFirst?{" "}
+                New to MumFirst?{" "}
                 <a className="linkbtn" href="/signup">
                   Create an account
                 </a>

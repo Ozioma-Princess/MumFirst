@@ -271,7 +271,7 @@ export default function TodayPage() {
       </section>
       <p className="a-small a-muted" style={{ paddingTop: 8 }}>
         <MoonIcon width={14} height={14} style={{ verticalAlign: -2, marginRight: 4 }} />
-        MamaFirst gives health information. It does not replace your doctor, nurse or hospital.
+        MumFirst gives health information. It does not replace your doctor, nurse or hospital.
       </p>
     </div>
   );

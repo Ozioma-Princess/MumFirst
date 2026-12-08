@@ -188,7 +188,3 @@ Desktop.ini
 *.swo
 *~
 CLAUDE.md
-
-# Claude local settings
-.claude/settings.local.json
-.claude/*.local.json

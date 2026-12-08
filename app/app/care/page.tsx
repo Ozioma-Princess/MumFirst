@@ -16,7 +16,7 @@ export default function CarePage() {
     <div className="a-stack">
       <div className="a-head" style={{ marginBottom: 0 }}>
         <div>
-          <p className="a-eyebrow">MamaConnect</p>
+          <p className="a-eyebrow">MumConnect</p>
           <h1 className="a-h1">Find care</h1>
           <p className="a-sub">Hospitals and clinics for mothers and babies.</p>
         </div>
@@ -110,7 +110,7 @@ export default function CarePage() {
           Share your health summary with the nurse or doctor — only if you choose to.
         </p>
         <Link className="btn btn-soft" href="/app/pass" style={{ marginTop: 12 }}>
-          Open MamaPass <ArrowIcon width={18} height={18} />
+          Open MumPass <ArrowIcon width={18} height={18} />
         </Link>
       </section>
     </div>

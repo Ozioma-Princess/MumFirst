@@ -124,7 +124,7 @@ export default function SosPage() {
           <p className="a-eyebrow" style={{ color: "var(--red)" }}>
             Emergency check
           </p>
-          <h1 className="a-h1">MamaSOS</h1>
+          <h1 className="a-h1">MumSOS</h1>
           <p className="a-sub">Tell us what’s happening. We’ll tell you what to do next.</p>
         </div>
         <a className="btn btn-red btn-sm2" href={`tel:${EMERGENCY_NUMBER}`}>
@@ -311,7 +311,7 @@ export default function SosPage() {
                 ) : (
                   <div className="actions">
                     <Link className="btn btn-primary btn-block" href="/app/guide">
-                      <ChatIcon width={20} height={20} /> Ask Mama a question
+                      <ChatIcon width={20} height={20} /> Ask Mum a question
                     </Link>
                     <Link className="btn btn-ghost btn-block" href="/app/care">
                       <MapPinIcon width={20} height={20} /> Find care

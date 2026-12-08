@@ -163,7 +163,7 @@ export function retrieve(query: string, opts: RetrieveOptions = {}): Hit[] {
 }
 
 /**
- * Is the best hit strong enough to answer from? If not, MamaGuide must NOT
+ * Is the best hit strong enough to answer from? If not, MumGuide must NOT
  * invent an answer — it refers the mother to a professional instead.
  */
 export function isSupported(hits: Hit[]): boolean {

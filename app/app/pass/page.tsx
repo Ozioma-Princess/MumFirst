@@ -91,7 +91,7 @@ export default function PassPage() {
     <div className="a-stack">
       <div className="a-head" style={{ marginBottom: 0 }}>
         <div>
-          <p className="a-eyebrow">MamaPass</p>
+          <p className="a-eyebrow">MumPass</p>
           <h1 className="a-h1">My health record</h1>
           <p className="a-sub">Everything a nurse may need, in one place — shared only when you choose.</p>
         </div>
@@ -170,7 +170,7 @@ export default function PassPage() {
 
       <div className="notice info" role="note">
         <AlertIcon width={18} height={18} />
-        <span>MamaPass is a personal record you maintain. It isn’t a hospital record, and a clinic may still need to see your original health card.</span>
+        <span>MumPass is a personal record you maintain. It isn’t a hospital record, and a clinic may still need to see your original health card.</span>
       </div>
     </div>
   );

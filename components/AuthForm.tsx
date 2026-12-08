@@ -90,7 +90,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
           <p>Trusted guidance, daily tracking and a fast path to help — from pregnancy to your baby’s first birthday.</p>
           <ul className="au-points">
             <li>
-              <CheckIcon width={20} height={20} /> Emergency check with MamaSOS
+              <CheckIcon width={20} height={20} /> Emergency check with MumSOS
             </li>
             <li>
               <CheckIcon width={20} height={20} /> Answers from approved health sources

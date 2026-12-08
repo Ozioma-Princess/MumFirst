@@ -161,7 +161,7 @@ export function EmergencyCard({ category, lang, contact }: { category: FlagCateg
       <section className="result yellow" aria-labelledby="ec-title">
         <div className="result-head">
           <p className="lvl">Needs a proper check</p>
-          <h2 id="ec-title">{pcm ? "Make we check dis one with MamaSOS" : "Let’s check this with MamaSOS"}</h2>
+          <h2 id="ec-title">{pcm ? "Make we check dis one with MumSOS" : "Let’s check this with MumSOS"}</h2>
           <p className="summary">
             {pcm
               ? "Wetin you talk fit be danger sign. Answer small questions make we know wetin to do."
@@ -171,7 +171,7 @@ export function EmergencyCard({ category, lang, contact }: { category: FlagCateg
         <div className="result-body">
           <div className="actions">
             <Link className="btn btn-primary btn-block" href="/app/sos">
-              <AlertIcon width={20} height={20} /> {pcm ? "Open MamaSOS" : "Check symptoms with MamaSOS"} <ArrowIcon width={18} height={18} />
+              <AlertIcon width={20} height={20} /> {pcm ? "Open MumSOS" : "Check symptoms with MumSOS"} <ArrowIcon width={18} height={18} />
             </Link>
             <a className="btn btn-ghost btn-block" href={`tel:${EMERGENCY_NUMBER}`}>
               <PhoneIcon width={20} height={20} /> Call {EMERGENCY_NUMBER} if it is getting worse
@@ -198,7 +198,7 @@ export function EmergencyCard({ category, lang, contact }: { category: FlagCateg
         </ol>
         <EmergencyActions contact={contact} />
         <p className="why" style={{ marginTop: 14 }}>
-          Want to describe what is happening? <Link className="linkbtn" href="/app/sos">Open MamaSOS</Link> — but don’t delay leaving for hospital.
+          Want to describe what is happening? <Link className="linkbtn" href="/app/sos">Open MumSOS</Link> — but don’t delay leaving for hospital.
         </p>
       </div>
     </section>

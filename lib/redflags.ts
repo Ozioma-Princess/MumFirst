@@ -43,7 +43,7 @@ const PATTERNS: Pattern[] = [
     re: /(baby|newborn|infant|pikin|he|she).{0,30}(not|no|refus\w*|can'?t|cannot|unable)\s+(to\s+)?(feed\w*|suck\w*|breastfe\w*|eat\w*|drink\w*|chop|take\s+(the\s+)?breast)/,
   },
 
-  // ── concerns that must go through MamaSOS questions rather than AI
+  // ── concerns that must go through MumSOS questions rather than AI
   { id: "baby-hot", category: "concern", re: /(baby|newborn|infant|pikin).{0,40}(hot|fever|high\s+temperature|burning)/ },
   { id: "baby-cold", category: "concern", re: /(baby|newborn|infant).{0,30}(cold|low\s+temperature)/ },
   { id: "jaundice", category: "concern", re: /jaundice|yellow(ish)?\s+(skin|eyes|palms|soles|baby)|(baby|skin|eyes).{0,20}yellow/ },

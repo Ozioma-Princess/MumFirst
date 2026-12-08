@@ -1,7 +1,7 @@
 import type { Lang, Level } from "./types";
 
 /**
- * MamaSOS rules engine — deterministic, no AI.
+ * MumSOS rules engine — deterministic, no AI.
  *
  * PROTOTYPE STATUS: every rule below is a draft based on widely published
  * WHO/IMNCI-style danger signs. The final rules and thresholds MUST be
@@ -331,8 +331,8 @@ export function outcomeCopy(level: Level, subject: Subject, lang: Lang): Outcome
       summary: "Wetin you tell us no show any danger sign for now.",
       steps: [
         "Keep dey watch, and rest well.",
-        "If anything change or e dey worry you, use MamaSOS again or go clinic.",
-        "You fit ask Mama Guide for more information.",
+        "If anything change or e dey worry you, use MumSOS again or go clinic.",
+        "You fit ask Mum Guide for more information.",
       ],
     };
   }
@@ -365,8 +365,8 @@ export function outcomeCopy(level: Level, subject: Subject, lang: Lang): Outcome
     summary: "What you told us does not show a danger sign right now.",
     steps: [
       "Rest, and keep watching for changes.",
-      "If anything changes or you are worried, use MamaSOS again or go to a clinic.",
-      "You can ask Mama Guide for more information.",
+      "If anything changes or you are worried, use MumSOS again or go to a clinic.",
+      "You can ask Mum Guide for more information.",
     ],
   };
 }

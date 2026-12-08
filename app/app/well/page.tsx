@@ -29,11 +29,11 @@ export default function WellPage() {
       <div className="a-head">
         <div>
           <p className="a-eyebrow">Your wellbeing</p>
-          <h1 className="a-h1">MamaWell</h1>
+          <h1 className="a-h1">MumWell</h1>
           <p className="a-sub">Looking after you matters as much as looking after baby.</p>
         </div>
       </div>
-      <div className="a-tabs" role="tablist" aria-label="MamaWell sections">
+      <div className="a-tabs" role="tablist" aria-label="MumWell sections">
         <button role="tab" aria-selected={tab === "mood"} onClick={() => setTab("mood")}>
           Mood check-in
         </button>
@@ -110,7 +110,7 @@ function MoodTab() {
                 </Link>
               ) : null}
               <Link className="btn btn-soft" href="/app/guide">
-                <ChatIcon width={20} height={20} /> Ask Mama about how I feel
+                <ChatIcon width={20} height={20} /> Ask Mum about how I feel
               </Link>
             </div>
           </section>
@@ -284,7 +284,7 @@ function RecoveryTab() {
       <section className="a-card">
         <h2 className="a-h2">Recovery tracking starts after birth</h2>
         <p className="a-muted" style={{ marginTop: 8 }}>
-          For now, use the <Link className="linkbtn" href="/app/well?tab=mood">mood check-in</Link> and MamaSOS if anything worries you during pregnancy.
+          For now, use the <Link className="linkbtn" href="/app/well?tab=mood">mood check-in</Link> and MumSOS if anything worries you during pregnancy.
         </p>
       </section>
     );
@@ -322,11 +322,11 @@ function RecoveryTab() {
             <div className="result-head">
               <p className="lvl">Worth checking</p>
               <h2>Some of what you logged needs a closer look</h2>
-              <p className="summary">Use MamaSOS to find out what to do next.</p>
+              <p className="summary">Use MumSOS to find out what to do next.</p>
             </div>
             <div className="result-body">
               <Link className="btn btn-primary btn-block" href="/app/sos">
-                <AlertIcon width={20} height={20} /> Check symptoms with MamaSOS
+                <AlertIcon width={20} height={20} /> Check symptoms with MumSOS
               </Link>
             </div>
           </section>

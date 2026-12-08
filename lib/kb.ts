@@ -1,5 +1,5 @@
 /**
- * MamaGuide knowledge base (for retrieval-augmented answers).
+ * MumGuide knowledge base (for retrieval-augmented answers).
  *
  * PROTOTYPE STATUS: these are plain-language summaries of widely published
  * maternal and newborn guidance (WHO, UNICEF, IMNCI-style danger signs,
@@ -93,7 +93,7 @@ export const KB: KbEntry[] = [
     source: "WHO IMNCI-style danger signs",
     audience: ["newborn"],
     keywords: ["danger signs", "emergency", "newborn", "fever", "hot", "cold", "fits", "convulsions", "fast breathing", "not feeding", "sleepy", "floppy", "chest indrawing"],
-    text: "Take a baby under 2 months to a hospital immediately if they: are not feeding well or cannot suck; have fits (convulsions); breathe fast or with the chest pulling in; feel hot (37.5 °C or above) or cold (below 35.5 °C); are very sleepy, floppy or only move when touched; have spreading redness around the cord; or have yellow palms and soles. Do not wait, and do not give home remedies instead. Use MamaSOS to check symptoms.",
+    text: "Take a baby under 2 months to a hospital immediately if they: are not feeding well or cannot suck; have fits (convulsions); breathe fast or with the chest pulling in; feel hot (37.5 °C or above) or cold (below 35.5 °C); are very sleepy, floppy or only move when touched; have spreading redness around the cord; or have yellow palms and soles. Do not wait, and do not give home remedies instead. Use MumSOS to check symptoms.",
   },
   {
     id: "newborn-jaundice",
@@ -181,7 +181,7 @@ export const KB: KbEntry[] = [
     source: "WHO postpartum danger signs",
     audience: ["postpartum"],
     keywords: ["danger signs", "postpartum", "bleeding", "heavy bleeding", "fever", "headache", "blurred vision", "fits", "chest pain", "breathing", "swollen leg", "smelly discharge", "emergency", "haemorrhage"],
-    text: "Go to hospital immediately if after giving birth you have: very heavy bleeding (soaking a pad in about an hour or passing large clots); fits; severe headache with blurred vision; difficulty breathing or chest pain; severe belly pain; fever or shaking chills; foul-smelling vaginal discharge; one leg that is swollen, red or painful; or thoughts of harming yourself or your baby. Do not wait to see if it improves. Use MamaSOS to check what you are feeling.",
+    text: "Go to hospital immediately if after giving birth you have: very heavy bleeding (soaking a pad in about an hour or passing large clots); fits; severe headache with blurred vision; difficulty breathing or chest pain; severe belly pain; fever or shaking chills; foul-smelling vaginal discharge; one leg that is swollen, red or painful; or thoughts of harming yourself or your baby. Do not wait to see if it improves. Use MumSOS to check what you are feeling.",
   },
   {
     id: "lochia",
@@ -221,7 +221,7 @@ export const KB: KbEntry[] = [
     source: "WHO maternal mental health guidance",
     audience: ["postpartum", "pregnant"],
     keywords: ["sad", "depression", "baby blues", "anxious", "anxiety", "crying", "hopeless", "mood", "mental health", "stress", "cope", "bonding", "postpartum depression", "overwhelmed", "lonely"],
-    text: "Many mothers feel tearful or moody in the first 2 weeks after birth (the baby blues) and this usually passes. Feeling very sad, anxious, empty or hopeless for longer than 2 weeks, losing interest in things, finding it hard to bond with baby, or being unable to cope may be postpartum depression. It is common, not your fault, and it can be treated. Talk to a health worker or someone you trust, and use the MamaWell check-in. If you have thoughts of harming yourself or your baby, get help immediately: go to the nearest hospital, call 112, and tell someone near you now.",
+    text: "Many mothers feel tearful or moody in the first 2 weeks after birth (the baby blues) and this usually passes. Feeling very sad, anxious, empty or hopeless for longer than 2 weeks, losing interest in things, finding it hard to bond with baby, or being unable to cope may be postpartum depression. It is common, not your fault, and it can be treated. Talk to a health worker or someone you trust, and use the MumWell check-in. If you have thoughts of harming yourself or your baby, get help immediately: go to the nearest hospital, call 112, and tell someone near you now.",
   },
   {
     id: "family-planning",
@@ -237,7 +237,7 @@ export const KB: KbEntry[] = [
     source: "WHO antenatal care guidance",
     audience: ["pregnant"],
     keywords: ["danger signs", "pregnancy", "bleeding", "headache", "blurred vision", "fits", "swelling", "fluid", "water broke", "reduced movement", "pain", "fever", "emergency", "belle"],
-    text: "Go to hospital immediately if you are pregnant and have: any vaginal bleeding; fits; a severe headache with blurred vision; severe belly pain; fever; difficulty breathing; fluid leaking from the vagina; sudden swelling of the face or hands; or your baby is moving less than usual or not at all. Do not wait to see if it improves. Use MamaSOS to check what you are feeling.",
+    text: "Go to hospital immediately if you are pregnant and have: any vaginal bleeding; fits; a severe headache with blurred vision; severe belly pain; fever; difficulty breathing; fluid leaking from the vagina; sudden swelling of the face or hands; or your baby is moving less than usual or not at all. Do not wait to see if it improves. Use MumSOS to check what you are feeling.",
   },
   {
     id: "antenatal-care",

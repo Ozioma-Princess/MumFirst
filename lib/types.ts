@@ -27,7 +27,7 @@ export interface Profile {
   consentAt?: number;
   onboarded: boolean;
   immunDone?: Record<string, string>; // vaccine id -> date done
-  // MamaPass
+  // MumPass
   bloodGroup?: string;
   allergies?: string;
   conditions?: string;

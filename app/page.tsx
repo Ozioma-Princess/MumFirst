@@ -40,26 +40,26 @@ const coreModules = [
     text: "Your baby’s age, your recovery stage, today’s care checklist and upcoming reminders — in one calm screen.",
   },
   {
-    name: "MamaSOS",
+    name: "MumSOS",
     tag: "Emergency triage",
     icon: <AlertIcon />,
     text: "Report symptoms by tapping, typing or voice. Clear follow-up questions, then a clear next step: guidance, a professional review, or emergency care.",
     featured: true,
   },
   {
-    name: "MamaGuide",
-    tag: "Ask Mama",
+    name: "MumGuide",
+    tag: "Ask Mum",
     icon: <ChatIcon />,
     text: "Ask questions about pregnancy, feeding, recovery and newborn care. Answers come from an approved clinical knowledge base, with sources shown.",
   },
   {
-    name: "MamaWell",
+    name: "MumWell",
     tag: "Mother’s wellbeing",
     icon: <LeafIcon />,
     text: "Track your own recovery and take private mood check-ins. Support is offered without judgement, and referral is always available.",
   },
   {
-    name: "MamaConnect",
+    name: "MumConnect",
     tag: "Find care",
     icon: <MapPinIcon />,
     text: "Verified clinics and hospitals with contact details, services and one-touch calling — so you know where to go and who to call.",
@@ -69,18 +69,18 @@ const coreModules = [
 const alsoModules = [
   { name: "My Baby", icon: <BabyIcon />, text: "Feeding, sleep, diapers, growth and an immunization calendar based on approved Nigerian schedules." },
   { name: "Omugwo Mode", icon: <UsersIcon />, text: "Invite husband and family with role-based access. You decide what each person sees." },
-  { name: "MamaCircle", icon: <CircleIcon />, text: "A moderated community of mothers, with anonymous options and nurse-led Q&A sessions." },
-  { name: "MamaVoice", icon: <MicIcon />, text: "English and Nigerian Pidgin first, with Igbo, Yoruba and Hausa on the way. Voice and low-data friendly." },
-  { name: "MamaPass", icon: <IdIcon />, text: "Your maternal and baby record, ready for any clinic visit or emergency — shared only with your consent." },
+  { name: "MumCircle", icon: <CircleIcon />, text: "A moderated community of mothers, with anonymous options and nurse-led Q&A sessions." },
+  { name: "MumVoice", icon: <MicIcon />, text: "English and Nigerian Pidgin first, with Igbo, Yoruba and Hausa on the way. Voice and low-data friendly." },
+  { name: "MumPass", icon: <IdIcon />, text: "Your maternal and baby record, ready for any clinic visit or emergency — shared only with your consent." },
 ];
 
 const journey = [
   { title: "Register", text: "Create your profile, choose your language and share your pregnancy or birth details." },
   { title: "Personalise", text: "MumFirst builds your care plan, milestones, reminders and dashboard." },
-  { title: "Everyday support", text: "Track care activities and ask MamaGuide whenever you’re unsure." },
-  { title: "Spot risk", text: "MamaSOS checks what you report against clinician-approved rules." },
+  { title: "Everyday support", text: "Track care activities and ask MumGuide whenever you’re unsure." },
+  { title: "Spot risk", text: "MumSOS checks what you report against clinician-approved rules." },
   { title: "Get help fast", text: "If it’s needed, you get emergency instructions or a professional referral." },
-  { title: "Postpartum care", text: "MamaWell and My Baby keep supporting you and your newborn." },
+  { title: "Postpartum care", text: "MumWell and My Baby keep supporting you and your newborn." },
   { title: "First birthday", text: "A care summary helps you move on to ongoing child healthcare." },
 ];
 
@@ -302,9 +302,9 @@ export default function Home() {
           <div className="container">
             <Reveal>
               <SectionHead
-                eyebrow="MamaSOS"
+                eyebrow="MumSOS"
                 title={<span id="safety-title">Clear next steps when it matters most</span>}
-                lead="Tell MamaSOS what you’re noticing. It asks the right follow-up questions, checks your answers against clinician-approved rules, and shows you exactly what to do next."
+                lead="Tell MumSOS what you’re noticing. It asks the right follow-up questions, checks your answers against clinician-approved rules, and shows you exactly what to do next."
               />
             </Reveal>
 

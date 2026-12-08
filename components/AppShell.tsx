@@ -103,7 +103,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             return (
               <Link key={n.href} href={n.href} className={n.sos ? "is-sos" : undefined} aria-current={active ? "page" : undefined}>
                 <Icon width={22} height={22} />
-                {n.key === "sos" ? "MamaSOS" : t(lang, n.key)}
+                {n.key === "sos" ? "MumSOS" : t(lang, n.key)}
               </Link>
             );
           })}
@@ -142,7 +142,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           const active = isActive(pathname, n.href, n.exact);
           if (n.sos) {
             return (
-              <Link key={n.href} href={n.href} className="is-sos" aria-current={active ? "page" : undefined} aria-label="MamaSOS emergency check">
+              <Link key={n.href} href={n.href} className="is-sos" aria-current={active ? "page" : undefined} aria-label="MumSOS emergency check">
                 <span className="sos-disc">
                   <Icon width={28} height={28} />
                 </span>

@@ -1,5 +1,5 @@
 /**
- * MamaConnect facility directory.
+ * MumConnect facility directory.
  *
  * IMPORTANT: these are well-known teaching hospitals included as STARTER
  * ENTRIES only. None of the details has been verified by MumFirst yet:

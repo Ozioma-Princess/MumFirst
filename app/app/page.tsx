@@ -134,7 +134,7 @@ export default function TodayPage() {
           <span className="a-small a-muted">{t(lang, "needHelpSub")}</span>
         </div>
         <Link href="/app/sos" className="btn btn-red btn-sm2">
-          MamaSOS <ArrowIcon width={18} height={18} />
+          MumSOS <ArrowIcon width={18} height={18} />
         </Link>
       </section>
 

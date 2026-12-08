@@ -286,7 +286,7 @@ export default function GuidePage() {
           kind: "error",
           text: rate
             ? "You’re asking very quickly — please wait a moment and try again."
-            : "I can’t reach Mama Guide right now. Check your connection and try again. If something feels urgent, use MamaSOS — it works without internet.",
+            : "I can’t reach Mum Guide right now. Check your connection and try again. If something feels urgent, use MumSOS — it works without internet.",
         },
       ]);
     } finally {
@@ -316,8 +316,8 @@ export default function GuidePage() {
     <div>
       <div className="a-head">
         <div>
-          <p className="a-eyebrow">Ask Mama</p>
-          <h1 className="a-h1">Mama Guide</h1>
+          <p className="a-eyebrow">Ask Mum</p>
+          <h1 className="a-h1">Mum Guide</h1>
           <p className="a-sub">Plain-language answers from approved health sources.</p>
         </div>
         {messages.length > 0 ? (
@@ -330,7 +330,7 @@ export default function GuidePage() {
       <div className="notice info" role="note">
         <AlertIcon width={18} height={18} />
         <span>
-          Mama Guide shares health information — it can’t diagnose or prescribe. Sources are a <strong>prototype knowledge base</strong> ({KB_STATUS.replace(/-/g, " ")}).
+          Mum Guide shares health information — it can’t diagnose or prescribe. Sources are a <strong>prototype knowledge base</strong> ({KB_STATUS.replace(/-/g, " ")}).
         </span>
       </div>
 
@@ -388,7 +388,7 @@ export default function GuidePage() {
         })}
 
         {loading ? (
-          <div className="bubble bot" role="status" aria-label="Mama Guide is typing">
+          <div className="bubble bot" role="status" aria-label="Mum Guide is typing">
             <span className="typing">
               <i />
               <i />
@@ -412,7 +412,7 @@ export default function GuidePage() {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={onKey}
-            placeholder={lang === "pcm" ? "Ask Mama anything…" : "Ask a question…"}
+            placeholder={lang === "pcm" ? "Ask Mum anything…" : "Ask a question…"}
             aria-label="Your question"
             maxLength={1000}
           />

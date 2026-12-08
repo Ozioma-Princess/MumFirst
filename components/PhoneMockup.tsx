@@ -48,7 +48,7 @@ export function PhoneMockup() {
 
           <div className="ph-sos">
             <AlertIcon width={18} height={18} />
-            Something feels wrong? MamaSOS
+            Something feels wrong? MumSOS
           </div>
         </div>
       </div>

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { scanRedFlags, topCategory } from "@/lib/redflags";
 import { retrieve, isSupported } from "@/lib/retrieve";
+import { getSource } from "@/lib/sources";
 import {
   GUARD_EN,
   GUARD_PCM,
@@ -183,11 +184,18 @@ export async function POST(req: Request) {
   return NextResponse.json({
     kind: "answer",
     answer,
-    sources: used.map((i) => ({
-      n: i + 1,
-      id: sources[i].id,
-      title: sources[i].title,
-      source: sources[i].source,
-    })),
+    sources: used.map((i) => {
+      const entry = sources[i];
+      const register = entry.sourceId ? getSource(entry.sourceId) : undefined;
+      return {
+        n: i + 1,
+        id: entry.id,
+        title: entry.title,
+        source: entry.source,
+        authority: register?.authority,
+        url: register?.url,
+        sourceId: entry.sourceId,
+      };
+    }),
   });
 }

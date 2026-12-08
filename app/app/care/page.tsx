@@ -3,14 +3,28 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useProfile } from "@/lib/auth-context";
-import { EMERGENCY_NUMBER, FACILITIES, NIGERIA_STATES, mapsSearchUrl } from "@/lib/facilities";
+import {
+  EMERGENCY_NUMBER,
+  FACILITIES,
+  FACILITY_DATA_VERSION,
+  NIGERIA_STATES,
+  mapsSearchUrl,
+  stateDisplayName,
+} from "@/lib/facilities";
 import { telHref } from "@/lib/phone";
 import { AlertIcon, ArrowIcon, MapPinIcon, PhoneIcon } from "@/components/Icons";
 
 export default function CarePage() {
   const profile = useProfile();
   const [state, setState] = useState(profile.state ?? "");
-  const list = useMemo(() => (state ? FACILITIES.filter((f) => f.state === state) : FACILITIES), [state]);
+  const [purpose, setPurpose] = useState<"all" | "emergency" | "immunization">("all");
+  const list = useMemo(
+    () =>
+      FACILITIES.filter(
+        (f) => (!state || f.state === state) && (purpose === "all" || f.purpose === purpose),
+      ),
+    [state, purpose],
+  );
 
   return (
     <div className="a-stack">
@@ -54,20 +68,38 @@ export default function CarePage() {
       <div className="notice" role="note">
         <AlertIcon width={18} height={18} />
         <span>
-          <strong>Starter directory — not yet verified.</strong> These are well-known hospitals. Their services, hours and phone numbers haven’t been verified by MumFirst yet, so please call ahead where you can. Verified listings will replace these before launch.
+          <strong>NHFR baseline directory (desk-verified, {FACILITY_DATA_VERSION}).</strong> Covers all 36 states and FCT Abuja with emergency referral hospitals (MamaSOS) and primary health clinics (immunization &amp; ANC). Exact phone lines, 24/7 readiness and clinic hours are pending local facility confirmation before live rollout.
         </span>
       </div>
 
-      <div className="field">
-        <label htmlFor="care-state">State</label>
-        <select id="care-state" className="select" value={state} onChange={(e) => setState(e.target.value)}>
-          <option value="">All states</option>
-          {NIGERIA_STATES.map((s) => (
-            <option key={s} value={s}>
-              {s}
-            </option>
-          ))}
-        </select>
+      <div className="row2" style={{ alignItems: "end" }}>
+        <div className="field" style={{ marginTop: 0 }}>
+          <label htmlFor="care-state">State</label>
+          <select id="care-state" className="select" value={state} onChange={(e) => setState(e.target.value)}>
+            <option value="">All states (37 jurisdictions)</option>
+            {NIGERIA_STATES.map((s) => (
+              <option key={s} value={s}>
+                {stateDisplayName(s)}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="field" style={{ marginTop: 0 }}>
+          <span className="lbl">Care need</span>
+          <div className="pills" role="group" aria-label="Filter by care need">
+            {(
+              [
+                ["all", "All"],
+                ["emergency", "Emergency (MumSOS)"],
+                ["immunization", "Immunization & ANC"],
+              ] as const
+            ).map(([val, label]) => (
+              <button key={val} type="button" className="pill-btn" aria-pressed={purpose === val} onClick={() => setPurpose(val)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
 
       {list.length === 0 ? (
@@ -84,11 +116,21 @@ export default function CarePage() {
               <div className="fac-meta">
                 <span className="a-badge brand">{f.kind}</span>
                 <span className="a-badge">
-                  {f.city}, {f.state}
+                  {f.lga}, {stateDisplayName(f.state)}
                 </span>
-                <span className="a-badge yellow">Not yet verified</span>
+                <span className="a-badge">{f.ownership}</span>
+                {f.emergency247 ? <span className="a-badge green">24/7 obstetric</span> : null}
+                {f.malariaVaccineAvailable ? <span className="a-badge green">Malaria R21 active</span> : null}
+                <span className="a-badge yellow">
+                  {f.verificationStatus === "Field_Validated"
+                    ? "Field validated"
+                    : f.verificationStatus === "Desk_Verified"
+                      ? "Desk verified (NHFR)"
+                      : "Pending field check"}
+                </span>
               </div>
-              <p className="a-small a-muted">{f.services.join(" · ")} (to be verified)</p>
+              {f.note ? <p className="a-small" style={{ marginTop: 4 }}><em>{f.note}</em></p> : null}
+              <p className="a-small a-muted">{f.services.join(" · ")}</p>
               <div className="fac-actions" style={{ marginTop: 14 }}>
                 {f.phone ? (
                   <a className="btn btn-primary btn-sm2" href={telHref(f.phone)}>

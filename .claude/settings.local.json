@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import docx\")",
+      "Bash(grep -E \"^\\(tsx|ts-node|vitest|jest\\)$\")",
+      "Bash(npm install *)"
+    ]
+  }
+}

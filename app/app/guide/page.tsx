@@ -14,6 +14,9 @@ interface Source {
   id: string;
   title: string;
   source: string;
+  authority?: string;
+  url?: string;
+  sourceId?: string;
 }
 interface Msg {
   id: string;
@@ -371,7 +374,14 @@ export default function GuidePage() {
                   <b>Sources</b>
                   {m.sources.map((s) => (
                     <span key={s.id}>
-                      <span className="cite">{s.n}</span> {s.title} — {s.source}
+                      <span className="cite">{s.n}</span> {s.title} —{" "}
+                      {s.url ? (
+                        <a href={s.url} target="_blank" rel="noopener noreferrer">
+                          {s.authority ?? s.source}
+                        </a>
+                      ) : (
+                        s.source
+                      )}
                     </span>
                   ))}
                 </div>

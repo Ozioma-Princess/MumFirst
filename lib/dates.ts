@@ -32,6 +32,23 @@ export function addDays(d: Date, n: number): Date {
   return x;
 }
 
+/**
+ * Add calendar months. Preserves day-of-month where possible (e.g. 31 Jan + 1
+ * month → 28/29 Feb, matching JS Date rollover semantics). Required by the
+ * NPHCDA schedule, whose month-labeled visits (5, 6, 7, 9, 12, 15 months) are
+ * defined in calendar months, not 30-day blocks.
+ */
+export function addMonths(d: Date, n: number): Date {
+  const x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const targetMonth = x.getMonth() + n;
+  const day = x.getDate();
+  x.setDate(1);
+  x.setMonth(targetMonth);
+  const lastDayOfTarget = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate();
+  x.setDate(Math.min(day, lastDayOfTarget));
+  return x;
+}
+
 /** Baby's age in whole days (0 on the birth date). Null if dob missing or in the future. */
 export function ageInDays(dob?: string | null, now: Date = new Date()): number | null {
   const d = parseDate(dob);

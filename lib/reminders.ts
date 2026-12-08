@@ -67,13 +67,13 @@ export function buildReminders(profile: Profile, now: Date = new Date()): Remind
     });
   }
 
-  for (const s of immunizationState(dob, done, now)) {
+  for (const s of immunizationState(dob, done, now, profile.state)) {
     if (s.status === "done") continue;
     if (s.status === "upcoming" && daysBetween(now, s.due) > 60) continue;
     out.push({
       id: `imm:${s.visit.id}`,
       title: `Immunization: ${s.visit.label}`,
-      detail: s.visit.vaccines.map((v) => v.name).join(", "),
+      detail: s.vaccines.map((v) => v.name).join(", "),
       due: s.due,
       kind: "immunization",
       urgency: s.status === "overdue" ? "overdue" : s.status === "due-soon" ? "soon" : "later",

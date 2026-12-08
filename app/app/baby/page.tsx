@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useProfile, useUid } from "@/lib/auth-context";
 import { addLog, deleteLog, setImmunDone, watchLogs } from "@/lib/db";
 import { ageInDays, dateKey, formatAge, formatLong, formatShort, formatTime, relativeDays } from "@/lib/dates";
-import { IMMUNIZATION_SCHEDULE_STATUS, immunizationState } from "@/lib/immunization";
+import { IMMUNIZATION_SCHEDULE_STATUS, IMMUNIZATION_SCHEDULE_VERSION, immunizationSource, immunizationState } from "@/lib/immunization";
 import { MILESTONES, bandForAge } from "@/lib/milestones";
 import type { LogEntry } from "@/lib/types";
 import { useTabParam } from "@/lib/use-tab";
@@ -404,7 +404,8 @@ function VaccineTab() {
   const uid = useUid();
   const [busy, setBusy] = useState<string | null>(null);
   const now = useMemo(() => new Date(), []);
-  const states = immunizationState(profile.baby?.dob, profile.immunDone, now);
+  const states = immunizationState(profile.baby?.dob, profile.immunDone, now, profile.state);
+  const source = immunizationSource();
 
   async function setDone(id: string, done: boolean) {
     setBusy(id);
@@ -423,7 +424,8 @@ function VaccineTab() {
       <div className="notice" role="note" style={{ marginBottom: 16 }}>
         <AlertIcon width={18} height={18} />
         <span>
-          Schedule based on the Nigeria routine immunization programme as commonly published — a draft ({IMMUNIZATION_SCHEDULE_STATUS.replace(/-/g, " ")}). Always confirm dates with your clinic and keep your child health card safe.
+          Schedule from the {source ? source.authority : "NPHCDA"} routine immunization programme ({IMMUNIZATION_SCHEDULE_STATUS.replace(/-/g, " ")}, version {IMMUNIZATION_SCHEDULE_VERSION}). Always confirm dates with your clinic and keep your child health card safe.
+          {profile.state ? <> Showing doses for <strong>{profile.state}</strong>.</> : null}
         </span>
       </div>
       {states.map((s) => (
@@ -446,12 +448,15 @@ function VaccineTab() {
             </span>
           </div>
           <ul>
-            {s.visit.vaccines.map((v) => (
+            {s.vaccines.map((v) => (
               <li key={v.name}>
                 <strong>{v.name}</strong> — {v.protects}
               </li>
             ))}
           </ul>
+          {s.visit.timingRule ? (
+            <p className="a-small a-muted" style={{ marginTop: 6 }}>{s.visit.timingRule}</p>
+          ) : null}
           {s.status === "done" ? (
             <button className="btn btn-ghost btn-sm2" onClick={() => setDone(s.visit.id, false)} disabled={busy === s.visit.id}>
               Undo
